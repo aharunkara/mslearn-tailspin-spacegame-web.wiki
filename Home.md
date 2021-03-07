@@ -7,4 +7,6 @@ test 2
 
 test 3
 
-test 4 with secret enabled
+test 4 with secret enabled,
+
+again
